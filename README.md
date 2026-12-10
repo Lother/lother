@@ -17,13 +17,13 @@
 `Go` `Python` `PHP` `Java` `TypeScript` · `AWS` `Azure` `GCP` `OCI` `Ubuntu` `Docker` · `Ansible` `Puppet` `Icinga2` `Grafana` `firewalld` · `PostgreSQL` `MySQL` `Redis` `Cassandra` `RabbitMQ` · `Nginx` `HAProxy` · `JavaScript` `Chrome Extension (MV3)`
 
 ### 🛠️ 業餘專案
+- [lother-dev-infra](https://github.com/Lother/lother-dev-infra)：個人網域 [lother.dev](https://lother.dev/) 實際上線的伺服器設定：自編 Nginx（HTTP/3、嚴格 CSP）、對 Docker 生效的 fail2ban 加自我監控 watchdog、Let's Encrypt DNS-01，封鎖規則附測試與 CI
 - [release-pipeline](https://github.com/Lother/release-pipeline)：多 repo 發版與同步管線範本（非同步發版、失敗分級、GitHub App token）
 - [leak-guard](https://github.com/Lother/leak-guard)：上傳與 git push 前的 fail-closed 防洩漏檢查工具
 - [fp-guard 指紋護盾](https://github.com/Lother/fp-guard)：Chrome 擴充功能，替 Canvas／WebGL／音訊等瀏覽器指紋加入每次不同的雜訊，涵蓋 iframe 與 Worker，並支援分站 proxy 與防 WebRTC 洩漏
 - [imgtr 圖片即譯](https://github.com/Lother/imgtr)：Chrome 擴充功能，用 Gemini 辨識網頁圖片裡的文字並翻譯，譯文疊回原圖位置；金鑰只存在本機，不經中間伺服器
 - [chatty](https://github.com/Lother/chatty)：Twitch 聊天桌面客戶端（Java）繁中分支：多帳號各自連線與 EventSub、以本機聊天記錄取代第三方服務、分頁窗格分割合併，自建 release 流程（v0.29-tw 起）
 - [argus](https://github.com/Lother/argus)：Claude Code agent 監控 VS Code 擴充功能（繁中分支）；自行加入成本分析工具：每個 prompt 的花費、快取重建、大型工具輸出、失敗原因與 sub-agent 統計
-- [lother.dev](https://lother.dev/)：Nginx／TLS／HTTP/3 與安全標頭的實驗場
 
 ### 📝 技術筆記
 - [多 repo 發版管線的四個設計決策](https://lother.github.io/notes/release-pipeline.html)
